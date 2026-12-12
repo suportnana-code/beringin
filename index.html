@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BERINGIN</title>
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <canvas id="c"></canvas>
+
+  <div id="loading" class="ui">
+    <div class="title">BERINGIN</div>
+    <div class="bar"><div id="loadfill"></div></div>
+    <div id="loadtext" data-i18n="loading">Loading…</div>
+  </div>
+
+  <div id="menu" class="ui hidden">
+    <div class="title">BERINGIN</div>
+    <div class="subtitle" data-i18n="subtitle">Explore a giant banyan tree</div>
+    <div class="buttons">
+      <button id="btnPlay" data-i18n="play">Play</button>
+      <button id="btnVR" class="hidden" data-i18n="enterVR">Enter VR</button>
+      <button id="btnSettings" data-i18n="settings">Settings</button>
+    </div>
+    <div class="hint" data-i18n="controlsDesktop">WASD move · Mouse look · Space jump · Shift run · Walk into bark to climb · V hide UI</div>
+    <div id="progress" class="hint"></div>
+  </div>
+
+  <div id="settings" class="ui hidden">
+    <div class="panel">
+      <h2 data-i18n="settings">Settings</h2>
+      <label><span data-i18n="musicVol">Music volume</span><input type="range" id="sMusic" min="0" max="1" step="0.05" /></label>
+      <label><span data-i18n="sfxVol">Effects volume</span><input type="range" id="sSfx" min="0" max="1" step="0.05" /></label>
+      <label><span data-i18n="mouseSens">Mouse sensitivity</span><input type="range" id="sSens" min="0.2" max="3" step="0.1" /></label>
+      <label><span data-i18n="vrMove">VR movement</span>
+        <select id="sMove"><option value="smooth" data-i18n="smooth">Smooth</option><option value="teleport" data-i18n="teleport">Teleport</option></select></label>
+      <label><span data-i18n="vignette">Comfort vignette</span><input type="checkbox" id="sVig" /></label>
+      <label><span data-i18n="language">Language</span>
+        <select id="sLang"><option value="en">English</option><option value="id">Bahasa Indonesia</option></select></label>
+      <div class="buttons">
+        <button id="btnReset" data-i18n="resetProgress">Reset progress</button>
+        <button id="btnBack" data-i18n="back">Back</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="hud" class="ui"><div id="counter"></div><div id="message"></div></div>
+  <div id="crosshair" class="ui hidden"></div>
+  <div id="fade"></div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
